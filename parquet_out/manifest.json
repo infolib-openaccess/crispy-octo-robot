@@ -4,37 +4,37 @@
       "name": "spy_ohlcv_daily",
       "description": "SPY daily OHLCV (Stooq)",
       "primaryKey": ["ts"],
-      "url": "https://cdn.jsdelivr.net/gh/GH_USER/GH_REPO@TAG/spy_ohlcv_daily.parquet"
+      "url": "https://cdn.jsdelivr.net/gh/infolib-openaccess/crispy-octo-robot@v1/spy_ohlcv_daily.parquet"
     },
     {
       "name": "vix_daily_close",
       "description": "VIX daily close (FRED VIXCLS)",
       "primaryKey": ["ts"],
-      "url": "https://cdn.jsdelivr.net/gh/GH_USER/GH_REPO@TAG/vix_daily_close.parquet"
+      "url": "https://cdn.jsdelivr.net/gh/infolib-openaccess/crispy-octo-robot@v1/vix_daily_close.parquet"
     },
     {
       "name": "ust_2y",
       "description": "US Treasury 2Y (FRED DGS2)",
       "primaryKey": ["ts"],
-      "url": "https://cdn.jsdelivr.net/gh/GH_USER/GH_REPO@TAG/ust_2y.parquet"
+      "url": "https://cdn.jsdelivr.net/gh/infolib-openaccess/crispy-octo-robot@v1/ust_2y.parquet"
     },
     {
       "name": "ust_10y",
       "description": "US Treasury 10Y (FRED DGS10)",
       "primaryKey": ["ts"],
-      "url": "https://cdn.jsdelivr.net/gh/GH_USER/GH_REPO@TAG/ust_10y.parquet"
+      "url": "https://cdn.jsdelivr.net/gh/infolib-openaccess/crispy-octo-robot@v1/ust_10y.parquet"
     },
     {
       "name": "cpi",
       "description": "CPI (FRED CPIAUCSL)",
       "primaryKey": ["ts"],
-      "url": "https://cdn.jsdelivr.net/gh/GH_USER/GH_REPO@TAG/cpi.parquet"
+      "url": "https://cdn.jsdelivr.net/gh/infolib-openaccess/crispy-octo-robot@v1/cpi.parquet"
     },
     {
       "name": "unemployment",
       "description": "Unemployment rate (FRED UNRATE)",
       "primaryKey": ["ts"],
-      "url": "https://cdn.jsdelivr.net/gh/GH_USER/GH_REPO@TAG/unemployment.parquet"
+      "url": "https://cdn.jsdelivr.net/gh/infolib-openaccess/crispy-octo-robot@v1/unemployment.parquet"
     }
   ]
 }
