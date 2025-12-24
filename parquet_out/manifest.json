@@ -1,0 +1,52 @@
+{
+  "datasets": [
+    {
+      "name": "spy_ohlcv_daily",
+      "description": "SPY daily OHLCV (Stooq)",
+      "primaryKey": [
+        "ts"
+      ],
+      "url": "https://infolib.org/library/datasets/spy_ohlcv_daily.parquet"
+    },
+    {
+      "name": "vix_daily_close",
+      "description": "VIX daily close (FRED VIXCLS)",
+      "primaryKey": [
+        "ts"
+      ],
+      "url": "https://infolib.org/library/datasets/vix_daily_close.parquet"
+    },
+    {
+      "name": "ust_2y",
+      "description": "US Treasury 2Y (FRED DGS2)",
+      "primaryKey": [
+        "ts"
+      ],
+      "url": "https://infolib.org/library/datasets/ust_2y.parquet"
+    },
+    {
+      "name": "ust_10y",
+      "description": "US Treasury 10Y (FRED DGS10)",
+      "primaryKey": [
+        "ts"
+      ],
+      "url": "https://infolib.org/library/datasets/ust_10y.parquet"
+    },
+    {
+      "name": "cpi",
+      "description": "CPI (FRED CPIAUCSL)",
+      "primaryKey": [
+        "ts"
+      ],
+      "url": "https://infolib.org/library/datasets/cpi.parquet"
+    },
+    {
+      "name": "unemployment",
+      "description": "Unemployment rate (FRED UNRATE)",
+      "primaryKey": [
+        "ts"
+      ],
+      "url": "https://infolib.org/library/datasets/unemployment.parquet"
+    }
+  ]
+}
